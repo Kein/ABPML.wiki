@@ -1,6 +1,6 @@
 ## WHY
 
-Imagine you want to mod some game logic and change character speed in an UE game. Traditionally, this is done by unpacking resources, finding character asset, editing it in HEX editor or any other specific tool, packing back into custom PAK and sideloading in an overwrite mode so the game will load your modified asset. While this is what you want for something like Meshes or Textures, it presents a couple of problems for logic mods:
+Imagine you want to mod some UE game and change character movement speed. Traditionally, this is done by unpacking resources, finding character asset, editing it in HEX editor or any other specific tool, packing back into custom PAK and sideloading in an overwrite mode so the game will load your modified asset. While this is what you want for something like Meshes or Textures, it presents a couple of problems for logic mods:
 
 * **only one "mod" can edit the same asset**  
 If your mod changes property with character's max walking speed and someone else wants to change jump height, they'd need to edit the same asset, means, two mods that edit the same asset will conflict.
